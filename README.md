@@ -18,7 +18,7 @@ UI test otomasyonu yapabiliyorum.
 
 ## Öne çıkan proje
 
-**[ParaBank UI Otomasyon Projesi](https://github.com/admin1/parabank12-automation)**
+**[ParaBank UI Otomasyon Projesi](https://github.com/pinartuney/parabank12-automation)**
 Demo bir bankacılık sitesi için Selenium, Cucumber ve Maven ile yazdığım test projesi.
 Kayıt, hesap açma ve para transferini test ediyor. Transferden sonra iki hesabın
 bakiyesini hesaplayıp doğruluyor, testler kırılınca ekran görüntüsü alıyor.
